@@ -1,0 +1,6 @@
+{
+  "name": "Rhythm Composer",
+  "description": "An interactive web application for learning and composing rhythms by dragging and dropping rhythmic cells onto a timeline. Users can listen to their creations with a synchronized metronome.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
